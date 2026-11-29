@@ -1,11 +1,11 @@
 {
-  "download_date": "2026-11-28",
+  "download_date": "2026-11-29",
   "files": [
     {
       "file": "european_wholesale_electricity_price_data_daily.csv",
       "url": "https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_daily.csv",
       "size_bytes": 3698447,
-      "sha256": "b29f4aa13d8cd0720d3170139dc74236e857c34fa5a28712f9eab4afc51d933b"
+      "sha256": "ad9897d69f3da889ebd321607b6dafca5edd2ffb760ba96a6f37a4c88b172cbb"
     }
   ]
 }
