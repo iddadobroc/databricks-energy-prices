@@ -1,11 +1,17 @@
 {
-  "download_date": "2026-12-30",
+  "download_date": "2026-12-31",
   "files": [
+    {
+      "file": "Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+      "url": "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+      "size_bytes": 4536666,
+      "sha256": "76cba72d1e459a8c002cfe91089a19e2a5f76f8f3629502d49d58cf69bc8a9c9"
+    },
     {
       "file": "european_wholesale_electricity_price_data_daily.csv",
       "url": "https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_daily.csv",
-      "size_bytes": 3729925,
-      "sha256": "453e22d99b3001c1ebdb5d931a1afe27f39f4fb33f0b3358521efab08bb2d180"
+      "size_bytes": 3731867,
+      "sha256": "72ac17edc90ad162be8b41caac3585665c3edd84e6da8d49c5a2c57c77fb68b7"
     }
   ]
 }
